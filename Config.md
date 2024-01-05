@@ -1,5 +1,5 @@
 Config file allows you to define details displayed by Rich Presence:
-You can use **[placeholders](Placeholders.md)** to display information about current game.
+You can use **[placeholders](Placeholders)** to display information about current game.
 
 | Key         | Description                                                                                                          | Default               |
 | ----------- | -------------------------------------------------------------------------------------------------------------------- | --------------------- |

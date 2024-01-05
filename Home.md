@@ -8,11 +8,11 @@ The recommended way to install LethalRichPresence is to use [Thunderstore](https
 
 ## Configuration
 
-LethalRichPresence uses a configuration file to define details displayed by Rich Presence. You can find it in `BepInEx/config/LethalRichPresence.cfg`. **[See more about configuration](Config.md)**.
+LethalRichPresence uses a configuration file to define details displayed by Rich Presence. You can find it in `BepInEx/config/LethalRichPresence.cfg`. **[See more about configuration](Config)**.
 
 ### Placeholders
 
-LethalRichPresence uses placeholders to display information about the game you're playing. **[See more about placeholders](Placeholders.md)**.
+LethalRichPresence uses placeholders to display information about the game you're playing. **[See more about placeholders](Placeholders)**.
 
 ## Screenshots
 
